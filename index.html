@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Portfolio</title>
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet"> -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="header" aria-label="Main navigation">
+        <a class="nav-item" href="index.html">Home</a>
+        <a class="nav-item" href="about.html">About</a>
+        <a class="nav-item" href="work.html">Work</a>
+        <a class="nav-item" href="resume.html">Resume</a>
+        <a class="nav-item" href="contact.html">Contact</a>
+    </nav>
+
+    
+    <section id="about" class="card about">
+        <h2 class="title">About Me</h2>
+            <p class="lead">Hi, I'm Adesina Emioluwa Justus, a curious, coffee-fueled web creator who turns pixels into playful experiences. I build clean, accessible interfaces with HTML, CSS and JavaScript, and I love solving UI puzzles and experimenting with motion. When I'm not coding, you'll find me sketching ideas, hunting for the perfect typeface, or learning a new trick to make the web friendlier. Let's make something beautiful together!</p>
+    </section>
+
+    <section id="work" class="card work">
+        <h2 class="title">My Work</h2>
+        <div class="grid">
+            <article class="card-item work1">
+                <h3>Project 1</h3>
+                <p>Description of your first project goes here.</p>
+            </article>
+            <article class="work-card work2">
+                <h3>Project 2</h3>
+                <p>Description of your second project goes here.</p>
+            </article>
+            <article class="work-card work3">
+                <h3>Project 3</h3>
+                <p>Description of your third project goes here.</p>
+            </article>
+        </div>
+    </section>
+
+
+    <section id="resume" class="card resume">
+        <h2 class="title">Resume</h2>
+        <h3>Skills</h3>
+        <ul class="list">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <h3>Experience</h3>
+        <ul class="list">
+            <li>Junior Developer</li>
+            <li>Intern at Company go my code</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="card contact">
+        <h2 class="title">Contact Me</h2>
+        <form class="form">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input class="input" type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input class="input" type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject:</label>
+                <input class="input" type="text" id="subject" name="subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea class="input" id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button class="btn-primary" type="submit">Send Message</button>
+        </form>
+    </section>
+</body>
+</html>
